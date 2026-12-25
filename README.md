@@ -29,22 +29,37 @@ Software Engineer with a solid foundation in software development and a passion 
 
 ## Featured projects
 
-<p>Click a project to open it.</p>
-
 <details name="projects" open>
-  <summary><b>💼 Huntly</b></summary>
+  <summary><b>Huntly</b></summary>
   <br />
-  <p>A job search app with a CV builder, LinkedIn job search and job scoring against your CV.</p>
-  <p><code>React</code> <code>Apify</code></p>
-  <p><a href="https://job-hunter.pharaoh-app.workers.dev/">Live app</a> &nbsp;·&nbsp; <a href="https://github.com/AhmedMaherElSaeidi/job-hunter">Code</a></p>
+  <div align="center">
+    <a href="https://job-hunter.pharaoh-app.workers.dev/">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./image/projects/huntly-dark.svg" />
+        <img src="./image/projects/huntly-light.svg" width="100%" alt="Huntly: Build your CV, search LinkedIn jobs, and see how well each job scores against your CV. Built with React, Apify." />
+      </picture>
+    </a>
+    <br /><br />
+    <a href="https://job-hunter.pharaoh-app.workers.dev/"><img src="https://img.shields.io/badge/Live%20demo-478778?style=for-the-badge" alt="Live demo" /></a>
+    <a href="https://github.com/AhmedMaherElSaeidi/job-hunter"><img src="https://img.shields.io/badge/Source%20code-555f66?style=for-the-badge" alt="Source code" /></a>
+  </div>
+  <br />
 </details>
 
 <details name="projects">
-  <summary><b>🔬 HuPMap Segmentation</b></summary>
+  <summary><b>HuPMap Segmentation</b></summary>
   <br />
-  <p>Graduation project: segmenting microvascular structures to help researchers understand blood vessel arrangement in human tissue.</p>
-  <p><code>React</code> <code>Image Segmentation</code></p>
-  <p><a href="https://github.com/AhmedMaherElSaeidi/HuPMap-Segmentation-ReactJS">Code</a></p>
+  <div align="center">
+    <a href="https://github.com/AhmedMaherElSaeidi/HuPMap-Segmentation-ReactJS">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./image/projects/hupmap-dark.svg" />
+        <img src="./image/projects/hupmap-light.svg" width="100%" alt="HuPMap Segmentation: Segmenting microvascular structures to help researchers understand how blood vessels are arranged in human tissue. Built with React, Image Segmentation." />
+      </picture>
+    </a>
+    <br /><br />
+    <a href="https://github.com/AhmedMaherElSaeidi/HuPMap-Segmentation-ReactJS"><img src="https://img.shields.io/badge/Source%20code-555f66?style=for-the-badge" alt="Source code" /></a>
+  </div>
+  <br />
 </details>
 
 ## Skills
