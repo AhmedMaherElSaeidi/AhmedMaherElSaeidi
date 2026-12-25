@@ -16,52 +16,70 @@ Software Engineer with **2+ years of full-stack experience**, including **1 year
 
 🎓 Helwan University · CGPA **3.94 / 4.00**
 
+## Connect with me
+
+<p align="center">
+  <a href="https://linkedin.com/in/ahmedmaherelsaeidi"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn" title="LinkedIn" width="28" height="28" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://kaggle.com/ahmedmaherelsaeidy"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kaggle/kaggle-original.svg" alt="Kaggle" title="Kaggle" width="28" height="28" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.hackerrank.com/ahmedelseaidy22?hr_r=1"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="HackerRank" title="HackerRank" width="28" height="28" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://twitter.com/_Ahmed__Maher"><img src="./svg/Xtwitter.svg" alt="X" title="X" width="28" height="28" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.facebook.com/AhmedMaherElSaeidi/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/facebook/facebook-original.svg" alt="Facebook" title="Facebook" width="28" height="28" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://instagram.com/ahmed_elsaeidi"><img src="./svg/instagram.svg" alt="Instagram" title="Instagram" width="28" height="28" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://open.spotify.com/user/ahmedmaher69"><img src="./svg/spotify.svg" alt="Spotify" title="Spotify" width="28" height="28" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.youtube.com/channel/UCL3Kf6BwwiZyN723LfiEsCA"><img src="./svg/youtube.svg" alt="YouTube" title="YouTube" width="28" height="28" /></a>&nbsp;&nbsp;&nbsp;
+</p>
+
 ## Featured projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💼 Huntly</h3>
-      <p>A job search app with a CV builder, LinkedIn job search and job scoring against your CV.</p>
-      <p><code>React</code> <code>Apify</code></p>
-      <p><a href="https://job-hunter.pharaoh-app.workers.dev/">Live app</a> &nbsp;·&nbsp; <a href="https://github.com/AhmedMaherElSaeidi/job-hunter">Code</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔬 HuPMap Segmentation</h3>
-      <p>Graduation project: segmenting microvascular structures to help researchers understand blood vessel arrangement in human tissue.</p>
-      <p><code>React</code> <code>Image Segmentation</code></p>
-      <p><a href="https://github.com/AhmedMaherElSaeidi/HuPMap-Segmentation-ReactJS">Code</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📚 Library Service Provider</h3>
-      <p>Manages books, user accounts and borrowing, with a separate frontend and backend.</p>
-      <p><code>React</code> <code>Express</code> <code>Sequelize</code> <code>JWT</code></p>
-      <p><a href="https://github.com/AhmedMaherElSaeidi/Library-Service-Provider-ReactJs">Frontend</a> &nbsp;·&nbsp; <a href="https://github.com/AhmedMaherElSaeidi/Library-Service-Provider-NodeJS">Backend</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📝 Documentation System</h3>
-      <p>A documentation website built on a GraphQL client and server.</p>
-      <p><code>Angular</code> <code>Apollo</code> <code>Express</code></p>
-      <p><a href="https://github.com/AhmedMaherElSaeidi/Documentation-System-Angular">Frontend</a> &nbsp;·&nbsp; <a href="https://github.com/AhmedMaherElSaeidi/Documentation-System-NodeJS">Backend</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📊 Project Management System</h3>
-      <p>Employees track hours, request vacations and manage tasks; leaders assign work; managers generate reports.</p>
-      <p><code>Java</code> <code>Desktop GUI</code></p>
-      <p><a href="https://github.com/AhmedMaherElSaeidi/Project-Management-System">Code</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🖥️ Ubuntu Task Manager</h3>
-      <p>Manages system processes and installed packages: list, control, install, upgrade and uninstall.</p>
-      <p><code>Ubuntu</code> <code>Linux</code></p>
-      <p><a href="https://github.com/AhmedMaherElSaeidi/Ubuntu-Task-Manager">Code</a></p>
-    </td>
-  </tr>
-</table>
+<p>Click a project to open it.</p>
+
+<details name="projects" open>
+  <summary><b>💼 Huntly</b></summary>
+  <br />
+  <p>A job search app with a CV builder, LinkedIn job search and job scoring against your CV.</p>
+  <p><code>React</code> <code>Apify</code></p>
+  <p><a href="https://job-hunter.pharaoh-app.workers.dev/">Live app</a> &nbsp;·&nbsp; <a href="https://github.com/AhmedMaherElSaeidi/job-hunter">Code</a></p>
+</details>
+
+<details name="projects">
+  <summary><b>🔬 HuPMap Segmentation</b></summary>
+  <br />
+  <p>Graduation project: segmenting microvascular structures to help researchers understand blood vessel arrangement in human tissue.</p>
+  <p><code>React</code> <code>Image Segmentation</code></p>
+  <p><a href="https://github.com/AhmedMaherElSaeidi/HuPMap-Segmentation-ReactJS">Code</a></p>
+</details>
+
+<details name="projects">
+  <summary><b>📚 Library Service Provider</b></summary>
+  <br />
+  <p>Manages books, user accounts and borrowing, with a separate frontend and backend.</p>
+  <p><code>React</code> <code>Express</code> <code>Sequelize</code> <code>JWT</code></p>
+  <p><a href="https://github.com/AhmedMaherElSaeidi/Library-Service-Provider-ReactJs">Frontend</a> &nbsp;·&nbsp; <a href="https://github.com/AhmedMaherElSaeidi/Library-Service-Provider-NodeJS">Backend</a></p>
+</details>
+
+<details name="projects">
+  <summary><b>📝 Documentation System</b></summary>
+  <br />
+  <p>A documentation website built on a GraphQL client and server.</p>
+  <p><code>Angular</code> <code>Apollo</code> <code>Express</code></p>
+  <p><a href="https://github.com/AhmedMaherElSaeidi/Documentation-System-Angular">Frontend</a> &nbsp;·&nbsp; <a href="https://github.com/AhmedMaherElSaeidi/Documentation-System-NodeJS">Backend</a></p>
+</details>
+
+<details name="projects">
+  <summary><b>📊 Project Management System</b></summary>
+  <br />
+  <p>Employees track hours, request vacations and manage tasks; leaders assign work; managers generate reports.</p>
+  <p><code>Java</code> <code>Desktop GUI</code></p>
+  <p><a href="https://github.com/AhmedMaherElSaeidi/Project-Management-System">Code</a></p>
+</details>
+
+<details name="projects">
+  <summary><b>🖥️ Ubuntu Task Manager</b></summary>
+  <br />
+  <p>Manages system processes and installed packages: list, control, install, upgrade and uninstall.</p>
+  <p><code>Ubuntu</code> <code>Linux</code></p>
+  <p><a href="https://github.com/AhmedMaherElSaeidi/Ubuntu-Task-Manager">Code</a></p>
+</details>
 
 ## Skills
 
@@ -80,19 +98,6 @@ Software Engineer with **2+ years of full-stack experience**, including **1 year
     <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=AhmedMaherElSaeidi&layout=compact&langs_count=5&hide_values=true&theme=catppuccin_mocha&hide_border=true" />
     <img src="https://github-stats-extended.vercel.app/api/top-langs?username=AhmedMaherElSaeidi&layout=compact&langs_count=5&hide_values=true&theme=catppuccin_latte&hide_border=true" alt="Most used languages" height="180" />
   </picture>
-</p>
-
-## Connect with me
-
-<p align="center">
-  <a href="https://linkedin.com/in/ahmedmaherelsaeidi"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn" title="LinkedIn" width="28" height="28" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://kaggle.com/ahmedmaherelsaeidy"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kaggle/kaggle-original.svg" alt="Kaggle" title="Kaggle" width="28" height="28" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.hackerrank.com/ahmedelseaidy22?hr_r=1"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="HackerRank" title="HackerRank" width="28" height="28" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://twitter.com/_Ahmed__Maher"><img src="./svg/Xtwitter.svg" alt="X" title="X" width="28" height="28" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.facebook.com/AhmedMaherElSaeidi/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/facebook/facebook-original.svg" alt="Facebook" title="Facebook" width="28" height="28" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://instagram.com/ahmed_elsaeidi"><img src="./svg/instagram.svg" alt="Instagram" title="Instagram" width="28" height="28" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://open.spotify.com/user/ahmedmaher69"><img src="./svg/spotify.svg" alt="Spotify" title="Spotify" width="28" height="28" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.youtube.com/channel/UCL3Kf6BwwiZyN723LfiEsCA"><img src="./svg/youtube.svg" alt="YouTube" title="YouTube" width="28" height="28" /></a>&nbsp;&nbsp;&nbsp;
 </p>
 
 <img src="./image/footer.png" width="100%" alt="" />
