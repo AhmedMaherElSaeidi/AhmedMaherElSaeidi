@@ -12,9 +12,7 @@
 
 ## About me
 
-Software Engineer with **2+ years of full-stack experience**, including **1 year working with AI**. I build scalable REST APIs and responsive frontends, and work with relational and NoSQL databases using JavaScript and Python. I'm comfortable with Agile collaboration and Git, in both technical and cross-functional teams.
-
-🎓 Helwan University · CGPA **3.94 / 4.00**
+Software Engineer with a solid foundation in software development and a passion for problem-solving. Over 2+ years of full-stack development experience, including 1 year working with AI, building scalable REST APIs, responsive frontends, and managing relational and NoSQL databases using JavaScript and Python. Skilled in Agile collaboration and Git version control, with expertise spanning both technical and cross-functional environments. CGPA: 3.94/4.00, Helwan University.
 
 ## Connect with me
 
@@ -47,38 +45,6 @@ Software Engineer with **2+ years of full-stack experience**, including **1 year
   <p>Graduation project: segmenting microvascular structures to help researchers understand blood vessel arrangement in human tissue.</p>
   <p><code>React</code> <code>Image Segmentation</code></p>
   <p><a href="https://github.com/AhmedMaherElSaeidi/HuPMap-Segmentation-ReactJS">Code</a></p>
-</details>
-
-<details name="projects">
-  <summary><b>📚 Library Service Provider</b></summary>
-  <br />
-  <p>Manages books, user accounts and borrowing, with a separate frontend and backend.</p>
-  <p><code>React</code> <code>Express</code> <code>Sequelize</code> <code>JWT</code></p>
-  <p><a href="https://github.com/AhmedMaherElSaeidi/Library-Service-Provider-ReactJs">Frontend</a> &nbsp;·&nbsp; <a href="https://github.com/AhmedMaherElSaeidi/Library-Service-Provider-NodeJS">Backend</a></p>
-</details>
-
-<details name="projects">
-  <summary><b>📝 Documentation System</b></summary>
-  <br />
-  <p>A documentation website built on a GraphQL client and server.</p>
-  <p><code>Angular</code> <code>Apollo</code> <code>Express</code></p>
-  <p><a href="https://github.com/AhmedMaherElSaeidi/Documentation-System-Angular">Frontend</a> &nbsp;·&nbsp; <a href="https://github.com/AhmedMaherElSaeidi/Documentation-System-NodeJS">Backend</a></p>
-</details>
-
-<details name="projects">
-  <summary><b>📊 Project Management System</b></summary>
-  <br />
-  <p>Employees track hours, request vacations and manage tasks; leaders assign work; managers generate reports.</p>
-  <p><code>Java</code> <code>Desktop GUI</code></p>
-  <p><a href="https://github.com/AhmedMaherElSaeidi/Project-Management-System">Code</a></p>
-</details>
-
-<details name="projects">
-  <summary><b>🖥️ Ubuntu Task Manager</b></summary>
-  <br />
-  <p>Manages system processes and installed packages: list, control, install, upgrade and uninstall.</p>
-  <p><code>Ubuntu</code> <code>Linux</code></p>
-  <p><a href="https://github.com/AhmedMaherElSaeidi/Ubuntu-Task-Manager">Code</a></p>
 </details>
 
 ## Skills
