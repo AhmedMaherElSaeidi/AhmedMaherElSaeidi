@@ -1,142 +1,98 @@
-<body>
-  <section align="center">
-    <div><img src="https://komarev.com/ghpvc/?username=ahmedmaherelsaeidi&label=Profile%20views&color=478778&style=flat"/></div>
-    <div><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=24&duration=3000&pause=2500&color=478778&center=true&vCenter=true&multiline=true&width=720&height=90&lines=Hi%2C+I'm+Ahmed+Maher+%F0%9F%91%8B%F0%9F%8F%BB;A+Software+Engineer+from+Egypt" alt="Typing SVG" /></a></div>
-        <section align="left">
-      <p color="#a569bd">
-Software Engineer with a solid foundation in software development and a passion for problem-solving. Over 2+ years of full-stack development experience, including 1 year working with AI, building scalable REST APIs, responsive frontends, and managing relational and NoSQL databases using JavaScript and Python. Skilled in Agile collaboration and Git version control, with expertise spanning both technical and cross-functional environments. CGPA: 3.94/4.00, Helwan University.
-      </p>
-    </section>
-  </section>
-    <br />
-  <section align="left">
-    <h2>
-      <img
-        src="./gif/Welcoming robot.gif"
-        width="50px"
-      />
-      Connect with me
-    </h2>
-<br/>    <div align="center">
-            <a
-              href="https://www.hackerrank.com/ahmedelseaidy22?hr_r=1"
-              target="_blank"
-            >
-              <img
-                src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg"
-                alt="https://www.hackerrank.com/ahmedelseaidy22?hr_r=1"
-                height="30"
-                width="30"
-              />
-            </a>&nbsp;&nbsp;&nbsp;
-            <a href="https://kaggle.com/ahmedmaherelsaeidy" target="_blank">
-              <img
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kaggle/kaggle-original.svg"
-                alt="ahmedmaherelsaeidy kaggle"
-                height="30"
-                width="40"
-              />
-            </a>&nbsp;&nbsp;&nbsp;
-            <a href="https://linkedin.com/in/ahmedmaherelsaeidi" target="_blank">
-              <img
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg"
-                alt="ahmedmaherelsaeidi linkedin"
-                height="30"
-                width="30"
-              />
-            </a>&nbsp;&nbsp;&nbsp;
-            <a
-              href="https://www.facebook.com/AhmedMaherElSaeidi/"
-              target="_blank"
-            >
-              <img
-                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/facebook/facebook-original.svg"
-                alt="AhmedMaherElSaeidi facebook"
-                height="30"
-                width="30"
-              />
-            </a>&nbsp;&nbsp;&nbsp;
-            <a href="https://twitter.com/_Ahmed__Maher" target="_blank">
-              <img
-                src="./svg/Xtwitter.svg"
-                alt="_Ahmed__Maher twitter"
-                height="30"
-                width="30"
-              />
-            </a>&nbsp;&nbsp;&nbsp;
-          </td>
-          <td>
-            <a href="https://instagram.com/ahmed_elsaeidi" target="_blank">
-              <img
-                src="./svg/instagram.svg"
-                alt="ahmed_elsaeidi instagram"
-                height="30"
-                width="30"
-              />
-            </a>&nbsp;&nbsp;&nbsp;
-            <a
-              href="https://open.spotify.com/user/ahmedmaher69?fbclid=IwAR3POfVPAYSua3RBoNrrkGnAca7e23UVCq8FoDl2MxII5PEG7Mw1pjkVglE"
-              target="_blank"
-            >
-              <img
-                src="./svg/spotify.svg"
-                alt="ahmedmaher69"
-                height="30"
-                width="30"
-              />
-            </a>&nbsp;&nbsp;&nbsp;
-            <a
-              href="https://www.youtube.com/channel/UCL3Kf6BwwiZyN723LfiEsCA"
-              target="_blank"
-            >
-              <img
-                src="./svg/youtube.svg"
-                alt="https://www.youtube.com/channel/ucl3kf6bwwizyn723lfiesca"
-                height="30"
-                width="40"
-              />
-            </a>
-    </div>
-  </section>
-    <br />
-  <section align="left">
-    <h2>
-      <img
-        src="./gif/Script Coding.gif"
-        width="25"
-      />
-      Skills
-    </h2>
-    <br />
-    <section align="center">
-      <img
-        src="https://skillicons.dev/icons?i=js,ts,html,css,react,vite,angular,bootstrap,sass,python,java,c,php,nodejs,express,sequelize,flask,mongodb,firebase,mysql,postgres,git,github,postman,vscode,pycharm,anaconda,scikitlearn,tensorflow,windows,ubuntu,photoshop,npm,selenium,powershell&perline=9&theme=light"
-      />
-    </section>
-  </section>
-  <br />
-  <section>
-    <h2>
-      <img
-        src="./gif/nerd analyze.gif"
-        width="25"
-      />
-      GitHub stats
-    </h2>
-    <br />
-    <section align="center">
-        <span><img
-          src="https://github-stats-extended.vercel.app/api?username=AhmedMaherElSaeidi&rank_icon=github&show_icons=true&include_all_commits=true&theme=catppuccin_latte"
-        /></span>
-      <span><img
-          src="https://github-stats-extended.vercel.app/api/top-langs?username=AhmedMaherElSaeidi&layout=compact&langs_count=5&hide_values=true&theme=catppuccin_latte"
-        /></span>
-  </section>
-    <br />
-    <section>
-      <img src="./gif/horizontal_line.gif" width="100%" />
-      <br />
-      <img src="./image/footer.png" width="100%" />
-    </section>
-  </section>
-</body>
+<div align="center">
+
+  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=28&duration=3000&pause=2500&color=478778&center=true&vCenter=true&multiline=true&width=720&height=100&lines=Hi%2C+I'm+Ahmed+Maher+%F0%9F%91%8B%F0%9F%8F%BB;A+Software+Engineer+from+Egypt" alt="Hi, I'm Ahmed Maher, a Software Engineer from Egypt" />
+
+  <p>
+    <a href="https://linkedin.com/in/ahmedmaherelsaeidi"><img src="https://img.shields.io/badge/LinkedIn-Connect-478778?style=flat-square" alt="Connect on LinkedIn" /></a>
+    <a href="https://personal-portfolio-iii.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-478778?style=flat-square" alt="Visit my portfolio" /></a>
+    <img src="https://komarev.com/ghpvc/?username=ahmedmaherelsaeidi&label=Profile%20views&color=478778&style=flat-square" alt="Profile views" />
+  </p>
+
+</div>
+
+## About me
+
+Software Engineer with **2+ years of full-stack experience**, including **1 year working with AI**. I build scalable REST APIs and responsive frontends, and work with relational and NoSQL databases using JavaScript and Python. I'm comfortable with Agile collaboration and Git, in both technical and cross-functional teams.
+
+🎓 Helwan University · CGPA **3.94 / 4.00**
+
+## Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💼 Huntly</h3>
+      <p>A job search app with a CV builder, LinkedIn job search and job scoring against your CV.</p>
+      <p><code>React</code> <code>Apify</code></p>
+      <p><a href="https://job-hunter.pharaoh-app.workers.dev/">Live app</a> &nbsp;·&nbsp; <a href="https://github.com/AhmedMaherElSaeidi/job-hunter">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔬 HuPMap Segmentation</h3>
+      <p>Graduation project: segmenting microvascular structures to help researchers understand blood vessel arrangement in human tissue.</p>
+      <p><code>React</code> <code>Image Segmentation</code></p>
+      <p><a href="https://github.com/AhmedMaherElSaeidi/HuPMap-Segmentation-ReactJS">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📚 Library Service Provider</h3>
+      <p>Manages books, user accounts and borrowing, with a separate frontend and backend.</p>
+      <p><code>React</code> <code>Express</code> <code>Sequelize</code> <code>JWT</code></p>
+      <p><a href="https://github.com/AhmedMaherElSaeidi/Library-Service-Provider-ReactJs">Frontend</a> &nbsp;·&nbsp; <a href="https://github.com/AhmedMaherElSaeidi/Library-Service-Provider-NodeJS">Backend</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📝 Documentation System</h3>
+      <p>A documentation website built on a GraphQL client and server.</p>
+      <p><code>Angular</code> <code>Apollo</code> <code>Express</code></p>
+      <p><a href="https://github.com/AhmedMaherElSaeidi/Documentation-System-Angular">Frontend</a> &nbsp;·&nbsp; <a href="https://github.com/AhmedMaherElSaeidi/Documentation-System-NodeJS">Backend</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📊 Project Management System</h3>
+      <p>Employees track hours, request vacations and manage tasks; leaders assign work; managers generate reports.</p>
+      <p><code>Java</code> <code>Desktop GUI</code></p>
+      <p><a href="https://github.com/AhmedMaherElSaeidi/Project-Management-System">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🖥️ Ubuntu Task Manager</h3>
+      <p>Manages system processes and installed packages: list, control, install, upgrade and uninstall.</p>
+      <p><code>Ubuntu</code> <code>Linux</code></p>
+      <p><a href="https://github.com/AhmedMaherElSaeidi/Ubuntu-Task-Manager">Code</a></p>
+    </td>
+  </tr>
+</table>
+
+## Skills
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,vite,angular,bootstrap,sass,python,java,c,php,nodejs,express,sequelize,flask,mongodb,firebase,mysql,postgres,git,github,postman,vscode,pycharm,anaconda,scikitlearn,tensorflow,windows,ubuntu,photoshop,npm,selenium,powershell&perline=12&theme=light" alt="JavaScript, TypeScript, React, Angular, Node.js, Express, Python, Java, databases and developer tools" />
+</p>
+
+## GitHub stats
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=AhmedMaherElSaeidi&rank_icon=github&show_icons=true&include_all_commits=true&theme=catppuccin_mocha&hide_border=true" />
+    <img src="https://github-stats-extended.vercel.app/api?username=AhmedMaherElSaeidi&rank_icon=github&show_icons=true&include_all_commits=true&theme=catppuccin_latte&hide_border=true" alt="GitHub stats" height="180" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=AhmedMaherElSaeidi&layout=compact&langs_count=5&hide_values=true&theme=catppuccin_mocha&hide_border=true" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=AhmedMaherElSaeidi&layout=compact&langs_count=5&hide_values=true&theme=catppuccin_latte&hide_border=true" alt="Most used languages" height="180" />
+  </picture>
+</p>
+
+## Connect with me
+
+<p align="center">
+  <a href="https://linkedin.com/in/ahmedmaherelsaeidi"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn" title="LinkedIn" width="28" height="28" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://kaggle.com/ahmedmaherelsaeidy"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kaggle/kaggle-original.svg" alt="Kaggle" title="Kaggle" width="28" height="28" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.hackerrank.com/ahmedelseaidy22?hr_r=1"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="HackerRank" title="HackerRank" width="28" height="28" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://twitter.com/_Ahmed__Maher"><img src="./svg/Xtwitter.svg" alt="X" title="X" width="28" height="28" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.facebook.com/AhmedMaherElSaeidi/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/facebook/facebook-original.svg" alt="Facebook" title="Facebook" width="28" height="28" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://instagram.com/ahmed_elsaeidi"><img src="./svg/instagram.svg" alt="Instagram" title="Instagram" width="28" height="28" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://open.spotify.com/user/ahmedmaher69"><img src="./svg/spotify.svg" alt="Spotify" title="Spotify" width="28" height="28" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.youtube.com/channel/UCL3Kf6BwwiZyN723LfiEsCA"><img src="./svg/youtube.svg" alt="YouTube" title="YouTube" width="28" height="28" /></a>&nbsp;&nbsp;&nbsp;
+</p>
+
+<img src="./image/footer.png" width="100%" alt="" />
